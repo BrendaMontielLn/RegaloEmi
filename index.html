@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hola Emi, Cuentame tu año</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="scrit.js" defer></script>
+</head>
+
+<body>
+
+    <header class="encabezado" id="home">
+
+        <div class="logo">
+            <img src="IMG/LOGOBREN-Photoroom.png" alt="logobren" height="100">
+        </div>
+
+        <nav class="menu">
+            <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Home</a>
+            <a href="#poemas">Poemas</a>
+            <a href="#mi-anio">Mi año</a>
+            <a href="#opinion">Opinión</a>
+            <a href="#canciones">Canciones</a>
+        </nav>
+
+        <button class="boton-tema" id="cambiar-tema" type="button" aria-label="Cambiar tema">
+            ☾⋆
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- logoemi-->
+
+        <section class="portada">
+
+            <div class="tarjeta-portada">
+
+                <h1><img src="IMG/acolibriemi.jpeg" alt="FONDO" height="500" width="2400"></h1>
+
+                <p>En el calido aire del verano, te recuerdo ahí</p>
+
+                
+
+            </div>
+
+        </section>
+
+
+        <!-- los poemas -->
+
+        <section class="seccion poemas" id="poemas">
+
+            <h2>POEMAS</h2>
+
+            <p class="subtitulo">
+                si siquieres puedes darme tu opinion
+            </p>
+
+            <div class="contenedor-poemas">
+
+                <!-- 1 -->
+
+                <article class="tarjeta-poema">
+
+                    <div class="poema-interior">
+
+                        <div class="poema-frente">
+                            <h3>INFANCIA</h3>
+                            <div style="text-align: center;">
+                            <img src="IMG/florrosa.png" alt="flor amarilla">
+</div>
+
+                        </div>
+
+                        <div class="poema-reverso">
+                            <h3>INFANCIA</h3>
+
+                            <p>
+                                Hora en que la yerba crece en la memoria del caballo. El viento pronuncia discursos ingenuos en honor de las lilas, y alguien entra en la muerte con los ojos abiertos como Alicia en el país de lo ya visto.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 2 -->
+
+                <article class="tarjeta-poema">
+
+                    <div class="poema-interior">
+
+                        <div class="poema-frente">
+                            <h3>EL MIEDO</h3>
+                            <img src="IMG/gatitosabrazo.png" alt="gatos juntos" width="600">
+
+                        </div>
+
+                        <div class="poema-reverso">
+                            <h3>EL MIEDO</h3>
+
+                            <p>
+                                En el eco de mis muertes aún hay miedo.
+
+¿Sabes tú del miedo?
+
+Sé del miedo cuando digo mi nombre.
+
+Es el miedo, el miedo con sombrero negro escondiendo ratas en mi sangre, o el miedo con labios muertos bebiendo mis deseos.
+
+Sí. En el eco de mis muertes aún hay miedo.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 3 -->
+
+                <article class="tarjeta-poema">
+
+                    <div class="poema-interior">
+
+                        <div class="poema-frente">
+                            <h3>Recuerdo de mi niñez</h3>
+                            <img src="IMG/floramarilla.png" alt="flor amarilla">
+
+                        </div>
+
+                        <div class="poema-reverso">
+                            <h3>Recuerdo de mi niñez</h3>
+
+                            <p>
+                                Señor
+
+Arroja los féretros de mi sangre
+
+Recuerdo mi niñez
+
+cuando yo era una anciana
+
+Las flores morían en mis manos
+
+porque la danza salvaje de la alegría
+
+les destruía el corazón
+
+Recuerdo las negras mañanas de sol
+
+cuando era niña
+
+es decir ayer
+
+es decir hace siglos
+
+Señor
+
+La jaula se ha vuelto pájaro
+
+y ha devorado mis esperanzas
+
+Señor
+
+La jaula se ha vuelto pájaro
+
+Qué haré con el miedo
+                            </p>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- las fotuch-->
+
+        <section class="seccion galeria" id="mi-anio">
+
+            <h2>MIS FOTOS FAVORITAS</h2>
+
+            <p class="subtitulo">
+                quiero ver las tuyas
+            </p>
+
+            <div class="contenedor-galeria">
+
+
+
+                <div class="categorias-fotos">
+
+                    <button class="categoria activa" data-categoria="flores" type="button">
+                        <img src="IMG/dalia.jpeg" alt="dalia">
+                        <span>Flores</span>
+                    </button>
+
+                    <button class="categoria" data-categoria="gatitos" type="button">
+                        <img src="IMG/gatopuerta.jpeg" alt="Gatitos">
+                        <span>Gatitos</span>
+                    </button>
+
+                    <button class="categoria" data-categoria="paisajes" type="button">
+                        <img src="IMG/arbolbonito.jpeg" alt="Paisajes">
+                        <span>Paisajes</span>
+                    </button>
+
+                </div>
+
+
+                <!-- foto del tema -->
+
+                <div class="foto-principal">
+
+                    <button class="flecha anterior" id="foto-anterior" type="button" aria-label="Fotografía anterior">
+                        &#10094;
+                    </button>
+
+                    <img src="IMG/dalia.jpeg" alt="Fotografía de mi año" id="imagen-principal">
+
+                    <button class="flecha siguiente" id="foto-siguiente" type="button" aria-label="Fotografía siguiente">
+                        &#10095;
+                    </button>
+
+                    <p id="numero-foto">1 / 3</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- las opinions-->
+
+        <section class="seccion opiniones" id="opinion">
+
+            <h2>EN MI OPMINION</h2>
+            <div style="display: flex; justify-content: center; align-items: center; height: 15vh;">
+            <img src="IMG/ositos2-Photoroom.png" alt="osos galleta" width="300">
+</div>
+
+            <p class="subtitulo">
+                
+            </p>
+
+            <div class="contenedor-acordeon">
+
+                <!--  1 -->
+
+                <article class="tarjeta-opinion">
+
+                    <button class="boton-acordeon" type="button" aria-expanded="false">
+                        <span>El rescate - Bunbury</span>
+                        <span class="simbolo">+</span>
+                    </button>
+
+                    <div class="contenido-opinion">
+                        <p>
+                            ok es buena le doy 8 porque tiene mejores canciones <br>
+                            esta buena pero no fue la mejor de todas 🗣️‼️
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <!--  2 -->
+
+                <article class="tarjeta-opinion">
+
+                    <button class="boton-acordeon" type="button" aria-expanded="false">
+                        <span>My turn - Not For Radio</span>
+                        <span class="simbolo">+</span>
+                    </button>
+
+                    <div class="contenido-opinion">
+                        <p>
+                            tremendo 1000, es buenisimaa <br>
+                            me identifico
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <!-- 3 -->
+
+                <article class="tarjeta-opinion">
+
+                    <button class="boton-acordeon" type="button" aria-expanded="false">
+                        <span>Standing next to me - The Last Shadow Puppets</span>
+                        <span class="simbolo">+</span>
+                    </button>
+
+                    <div class="contenido-opinion">
+                        <p>
+                            le doy 105
+                            me trae recuerdos
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <!--  4 -->
+
+                <article class="tarjeta-opinion">
+
+                    <button class="boton-acordeon" type="button" aria-expanded="false">
+                        <span>Perfume de mujer</span>
+                        <span class="simbolo">+</span>
+                    </button>
+
+                    <div class="contenido-opinion">
+                        <p>
+                            sabe creo no la vi
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <!--  5 -->
+
+                <article class="tarjeta-opinion">
+
+                    <button class="boton-acordeon" type="button" aria-expanded="false">
+                        <span>Perfect Days</span>
+                        <span class="simbolo">+</span>
+                    </button>
+
+                    <div class="contenido-opinion">
+                        <p>
+                            tampoco la vi
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <!-- 6 -->
+
+                <article class="tarjeta-opinion">
+
+                    <button class="boton-acordeon" type="button" aria-expanded="false">
+                        <span>Museo</span>
+                        <span class="simbolo">+</span>
+                    </button>
+
+                    <div class="contenido-opinion">
+                        <p>
+                        0 esta bien aburrida
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- cuestionario -->
+
+        <section class="seccion cuestionario" id="responde">
+
+            <h2>Responde</h2>
+
+            <p class="subtitulo">
+                Quiero saber qué piensas
+            </p>
+
+
+            <!-- 1 -->
+
+            <article class="tarjeta-pregunta">
+
+                <h3>¿Qué piensas de mis opiniones?</h3>
+
+                <div class="opciones">
+
+                    <button class="opcion" data-pregunta="1" data-respuesta="No le sabes" type="button">
+                        No le sabes
+                    </button>
+
+                    <button class="opcion" data-pregunta="1" data-respuesta="Estoy de acuerdo" type="button">
+                        Estoy de acuerdo
+                    </button>
+
+                    <button class="opcion" data-pregunta="1" data-respuesta="Estás loca" type="button">
+                        Estás loca
+                    </button>
+
+                </div>
+
+                <p class="respuesta-cuestionario" id="respuesta-1"></p>
+
+            </article>
+
+
+            <!-- Pregunta 2 -->
+
+            <article class="tarjeta-pregunta">
+
+                <h3>¿Te gustó mi regalo?</h3>
+
+                <div class="opciones">
+
+                    <button class="opcion" data-pregunta="2" data-respuesta="No, está horrible" type="button">
+                        No, está horrible
+                    </button>
+
+                    <button class="opcion" data-pregunta="2" data-respuesta="Más o menos" type="button">
+                        Más o menos
+                    </button>
+
+                    <button class="opcion" data-pregunta="2" data-respuesta="Me encantó" type="button">
+                        Me encantó
+                    </button>
+
+                </div>
+
+                <p class="respuesta-cuestionario" id="respuesta-2"></p>
+
+            </article>
+
+
+            <!-- 3 -->
+
+            <article class="tarjeta-pregunta">
+
+                <h3>¿Crees que puedo mejorar el regalo?</h3>
+
+                <div class="opciones">
+
+                    <button class="opcion" data-pregunta="3" data-respuesta="Sí, porque está horrible" type="button">
+                        Sí, porque está horrible
+                    </button>
+
+                    <button class="opcion" data-pregunta="3" data-respuesta="No, un poco" type="button">
+                        No, un poco
+                    </button>
+
+                    <button class="opcion" data-pregunta="3" data-respuesta="No, está perfecto" type="button">
+                        No, está perfecto
+                    </button>
+
+                </div>
+
+                <p class="respuesta-cuestionario" id="respuesta-3"></p>
+
+            </article>
+
+        </section>
+
+
+        <!-- califi -->
+
+        <section class="seccion calificacion" id="calificacion">
+
+            <h2>Califica mi regalo</h2>
+
+            <p class="subtitulo">
+                ¿Cuántas estrellas le das?
+            </p>
+
+            <div class="estrellas" id="estrellas">
+                <button class="estrella" data-calificacion="1" type="button" aria-label="1 estrella">★</button>
+                <button class="estrella" data-calificacion="2" type="button" aria-label="2 estrellas">★</button>
+                <button class="estrella" data-calificacion="3" type="button" aria-label="3 estrellas">★</button>
+                <button class="estrella" data-calificacion="4" type="button" aria-label="4 estrellas">★</button>
+                <button class="estrella" data-calificacion="5" type="button" aria-label="5 estrellas">★</button>
+            </div>
+
+            <p id="resultado-calificacion">
+                ok bai
+            </p>
+
+        </section>
+
+
+        <!-- canciones -->
+
+        <section class="seccion canciones" id="canciones">
+
+
+            <section class="seccion canciones" id="canciones">
+
+            <h2>Canciones para ti</h2>
+
+            <p class="subtitulo">
+                Algunas canciones que quiero compartir contigo.
+            </p>
+
+            <div class="carrusel-canciones">
+
+                <button class="flecha-cancion anterior" id="cancion-anterior" type="button" aria-label="Canción anterior">
+                    &#10094;
+                </button>
+
+                <div class="contenedor-canciones" id="lista-canciones">
+                    <!-- Las canciones se llenan solas desde scrit.js -->
+                </div>
+
+                <button class="flecha-cancion siguiente" id="cancion-siguiente" type="button" aria-label="Canción siguiente">
+                    &#10095;
+                </button>
+
+            </div>
+
+            <p id="numero-cancion">1 / 6</p>
+
+        </section>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+
+    <!-- carta -->
+
+        <section class="seccion carta" id="carta">
+
+            <h2>Una carta para ti</h2>
+
+            <p class="subtitulo">
+                Unas palabras para cerrar el año.
+            </p>
+
+            <article class="tarjeta-carta">
+
+                <p class="fecha-carta">Diciembre 2026</p>
+
+                <p class="saludo-carta">Querido Emi,</p>
+
+                <div class="texto-carta">
+                    <p>
+                        
+                        Escrito desde mi chumpu,<br>
+                        me da risa, me siento como la de "a todos los chicos" <br>
+                        pero bueno tambien me da cringe, y me da cringe usar cringe en el 2026 <br>
+                        como tampoco nos conocemos del todo (nada) no se de que escribir esta carta <br>
+                        todo el año pense en esta tradicion rarita que tenemos, me da rarito pero la verdad me gusta <br>
+                        asi que escribire de lo que pense en el año, por que fue el peor año de mi vida xd lol <br>
+                        descubri que el mundo no es tan amable, porque una señora (una viejita, hija de perra) me robo $2000 <br>
+                        Que puedes querer mucho a las personas y aun así no ser <br>
+                        correspondida de la misma manera. Que puedes esforzarte por pertenecer a un lugar y aun así sentirte completamente fuera de él. Y que, a veces, la gente puede lastimarte sin que hayas hecho absolutamente nada para merecerlo. <br>
+                        bien fakin proyectadaaaa xddd , que asco <br>
+                        y solo por eso "chtm" de molotov fue el Soundtrack de mi año, por eso la puse en la lista <br>
+                        pero ya no se que mas decir, trate que fuera una reflexion pero me di asco <br>
+                        escucha "A casa de los Daniel" todo el album y tambien el de "So Tonight That I Might See"
+                    </p>
+                </div>
+
+                <p class="firma-carta">
+                    Con cariño,<br>
+                    <span>Bren</span>
+                </p>
+
+            </article>
+
+        </section>
+
+
+    <footer class="pie-pagina">
+
+        <p>lol nos vemos el Proximo año</p>
+
+        
+
+        <span>BM</span>
+
+    </footer>
+
+    <!-- Música de fondo -->
+    <audio id="musica-fondo" loop>
+        <source src="IMG/nsqk - ¿Qué Tan Cerca Es Cerca .mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="boton-musica" class="boton-musica" type="button" aria-label="Reproducir o pausar música">
+        🗣️
+    </button>
+
+
+    
+</body>
+
+</html>
