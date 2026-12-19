@@ -807,3 +807,128 @@ body.modo-oscuro .contenido-opinion {
         padding: 28px 22px;
     }
 }
+
+
+/* celu*/
+
+@media (max-width: 768px) {
+
+    .encabezado {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 12px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .menu {
+        gap: 13px;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    .portada {
+        min-height: 260px;
+    }
+
+    .contenedor-poemas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contenedor-galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .categorias-fotos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .categoria img {
+        height: 85px;
+    }
+
+    .foto-principal {
+        height: 300px;
+    }
+
+    .contenedor-canciones,
+    .contenedor-recuerdos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .menu {
+        gap: 10px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .seccion {
+        padding: 40px 18px;
+    }
+
+    .contenedor-poemas {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+    }
+
+    .tarjeta-poema {
+        height: 200px;
+    }
+
+    .categorias-fotos {
+        gap: 8px;
+    }
+
+    .categoria {
+        padding: 5px;
+        font-size: 12px;
+    }
+
+    .categoria img {
+        height: 65px;
+    }
+
+    .foto-principal {
+        height: 250px;
+    }
+
+    .contenedor-canciones,
+    .contenedor-recuerdos {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+    }
+
+    .tarjeta-pregunta {
+        padding: 18px 12px;
+    }
+
+    .opciones {
+        flex-direction: column;
+    }
+
+    .opcion {
+        width: 100%;
+    }
+
+    .contenedor-acordeon {
+        padding: 10px;
+    }
+
+    .boton-acordeon {
+        font-size: 14px;
+    }
+
+}
